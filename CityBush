@@ -1,0 +1,10 @@
+#ifndef CITYBUSH
+#define CITYBUSH
+
+class CityBus
+{
+public:
+    CityBus();
+};
+
+#endif // CITYBUSH

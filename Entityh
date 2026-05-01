@@ -1,0 +1,10 @@
+#ifndef ENTITYH
+#define ENTITYH
+
+class Entity
+{
+public:
+    Entity();
+};
+
+#endif // ENTITYH

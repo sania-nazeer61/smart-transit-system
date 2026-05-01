@@ -1,0 +1,10 @@
+#ifndef CUSTOMDATEH
+#define CUSTOMDATEH
+
+class CustomDate
+{
+public:
+    CustomDate();
+};
+
+#endif // CUSTOMDATEH

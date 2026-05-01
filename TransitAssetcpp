@@ -1,0 +1,3 @@
+#include "TransitAsset.h"
+
+TransitAsset::TransitAsset() {}
