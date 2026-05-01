@@ -1,0 +1,23 @@
+# Project Identification
+PROJECT_NAME           = "Smart Transit System"
+PROJECT_NUMBER         = 1.0
+OUTPUT_DIRECTORY       = ./docs
+
+# Input Sources
+# Include the root and src directories to find all project files
+INPUT                  = ./ ./src
+FILE_PATTERNS          = *.cpp *.h *.ui
+RECURSIVE              = YES
+
+# Extraction Settings
+# Extract private and static members to show full implementation detail
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# Output Formats
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+# Visualizations
+CLASS_DIAGRAMS         = YES
